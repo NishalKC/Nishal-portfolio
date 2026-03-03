@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio – Nishal KC</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="home" id="home">
+    <nav>
+      <div class="left">
+        <h1>Nishal KC</h1>
+      </div>
+      <div class="right">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          
+        </ul>
+      </div>
+    </nav>
+
+    <div class="content">
+      <div class="text">
+        <h2>Hello, it's me</h2>
+        <h1>Nishal KC</h1>
+        <h2>And I am a web developer</h2>
+
+        <!-- Social icons -->
+        <div class="social">
+            <a href="https://www.facebook.com/CodeWithNishal">
+          <img src="facebook.png" alt="Facebook"></a>
+          <a href="https://www.instagram.com/kcnishal954/">
+          <img src="download-removebg-preview.png" alt="Instagram"></a>
+          <a href="">
+          <img src="whatsapp-removebg-preview.png" alt="WhatsApp"></a>
+          <a href="https://www.linkedin.com/in/nishal-kc-289662359/">
+          <img src="linkin.png" alt="LinkedIn"></a>
+        </div>
+
+        <button><a href="https://www.facebook.com/CodeWithNishal">More about me</a></button>
+      </div>
+
+      <img class="hero" src="hero.jpeg" alt="Hero Image">
+    </div>
+  </div>
+
+  <div class="about" id="about">
+    <img src="hero.jpeg" alt="">
+    <div class="about-text">
+      <h1>About Me</h1>
+        <h2>Nishal KC</h2>
+        <p>
+            I’m Nishal KC, a passionate 14-year-old web developer and tech enthusiast from Dang, Nepal. I love turning ideas into interactive websites and exploring new technologies—from front-end design to AI and game development. My goal is to keep learning, build meaningful projects, and share my journey with the world.
+        </p>
+     <button><a href="https://www.facebook.com/CodeWithNishal" style="color: wheat;">More About ME</a></button>
+  </div>
+</div>
+    <h1 class="h1">My skills</h1>
+<div class="skills" id="skills">
+
+    <div class="skill">
+        <img src="html.png" alt="">
+        <h3>Html</h3>
+    </div>
+    <div class="skill">
+        <img src="css.png" alt="">
+        <h3>css</h3>
+    </div>
+    <div class="skill">
+        <img src="js.png" alt="">
+        <h3>Javascript</h3>
+    </div>
+    <div class="skill">
+        <img src="py.png" alt="">
+        <h3>python</h3>
+    </div>
+
+    <div class="skill">
+            <img src="react-removebg-preview.png" alt="">
+            <h3>react</h3>
+    </div>
+        <div class="skill">
+            <img src="vs.png" alt="">
+            <h3>vs code</h3>
+        </div>
+    
+  </div>
+    <h1 class="h1">MY Projects</h1>
+<section class="projects" id="projects">
+  <div class="project-card">
+    <img src="calculator.png" alt="Calculator Web App">
+    <div class="project-card-content">
+      <h3>Calculator Web App</h3>
+      <p>A responsive calculator built with HTML, CSS, and JavaScript.  
+         Supports basic arithmetic operations with a clean, mobile-friendly UI.</p>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="spotify.png" alt="Spotify Clone">
+    <div class="project-card-content">
+      <h3>Spotify Clone</h3>
+      <p>A modern music-player interface featuring playlists, playback controls,
+         and dynamic song lists. Built using HTML, CSS, and vanilla JavaScript.</p>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="cart.png" alt="Shopping Cart Website">
+    <div class="project-card-content">
+      <h3>Shopping Cart Website</h3>
+      <p>An e-commerce front-end with live cart updates, product browsing, and
+         quantity management. Designed for a seamless shopping experience on all devices.</p>
+    </div>
+  </div>
+</section>
+<h1 class="h1">Contact</h1>
+<div class="contact" id="contact">
+    <div class="left">
+        <h1>Get In Touch</h1>
+        <h2>Email : <span>kcnishal123@gmail.com</span></h2>
+        <h2><span>+123 4560 789</span></h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas ipsum reprehenderit, reiciendis similique rerum praesentium quae odit ipsa quaerat quos alias cupiditate eius. Soluta qui laudantium modi. Commodi, molestias magnam.</p>
+    </div>
+    <div class="right">
+        <h3>Contact US</h3>
+        <form onsubmit="sendEmail()">
+
+            <input type="text" placeholder="Name"  name="" id="name">
+            <input type="email" placeholder="Email" id ="email" name="">
+            <textarea name="" placeholder="Message" id="message"></textarea>
+            <button id="btn" >Send</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>Created & Designed by Nishal KC | &copy; 2024 All rights reserved</p>
+
+</footer>
+   <script>
+        (function () {
+  emailjs.init("W50dUFRmrypXDOo2t"); // Using your public key
+})();
+
+function sendEmail() {
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  if (!name || !email || !message) {
+    alert("Please fill in all fields.");
+    return;
+  }
+
+  emailjs.send("service_mejalgy", "template_c0juyqa", {
+    from_name: name,
+    from_email: email,
+    message: message,
+  })
+  .then(
+    () => {
+      alert("Message sent successfully!");
+      document.getElementById("name").value = "";
+      document.getElementById("email").value = "";
+      document.getElementById("message").value = "";
+    },
+    (error) => {
+      alert("Failed to send message. Try again.");
+      console.error(error);
+    }
+  );
+}
+
+
+
+
+  
+    </script>
+</body>
+</html>
